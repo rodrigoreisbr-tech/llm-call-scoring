@@ -1,0 +1,11 @@
+version: v1
+description: Short criteria, no level anchors, no evidence required. A typical first draft.
+scale: [1, 4]
+evidence_required: false
+criteria:
+  opening: Did the rep open the call well?
+  discovery: Did the rep ask good discovery questions?
+  qualification: Did the rep qualify the prospect?
+  value: Did the rep explain the value of the product?
+  objection_handling: Did the rep handle objections well?
+  next_step: Did the rep secure a next step?

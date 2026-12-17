@@ -1,0 +1,39 @@
+version: v2
+description: Behavioral anchors for every level, a verbatim evidence quote for every score, and a tie-break rule.
+scale: [1, 4]
+evidence_required: true
+rules:
+  - Score only what is in the transcript. Do not assume anything that was not said.
+  - Every score needs a verbatim quote from the transcript (rep or prospect) that justifies it.
+  - If the call sits between two levels, choose the lower one.
+criteria:
+  opening:
+    1: No introduction or reason for the call; launches straight into a pitch.
+    2: Says name and company but gives no reason that is relevant to the prospect.
+    3: Name, company and a relevant reason for the call, but does not check if it is a good time.
+    4: Name, company, a reason tied to the prospect's role or company, and asks permission to continue.
+  discovery:
+    1: Asks no questions about the prospect's situation.
+    2: Only closed or leading questions (yes/no, "wouldn't you agree").
+    3: At least one open question about the current process, but does not follow up on the answer.
+    4: Open questions about the current process and a follow-up that uncovers a concrete pain or its impact (time, cost, errors).
+  qualification:
+    1: Does not establish the prospect's role, decision process, timing or fit.
+    2: Establishes one of role, decision process, timing or company fit.
+    3: Establishes two of them.
+    4: Establishes three or more of role, decision process, timing and company fit.
+  value:
+    1: No value statement, or only a feature list.
+    2: Generic benefits not connected to anything the prospect said.
+    3: Connects the product to the prospect's situation in general terms.
+    4: Connects a specific capability to the specific pain the prospect described, ideally with a proof point (customer, number).
+  objection_handling:
+    1: Ignores the objection, argues, or gives up immediately.
+    2: Responds to the objection without acknowledging or exploring it.
+    3: Acknowledges the objection and responds with a relevant point.
+    4: Acknowledges, asks a question to understand the concern, and responds with a point that addresses it.
+  next_step:
+    1: Call ends with no next step or a vague "I'll send some info".
+    2: Asks for a meeting but nothing is agreed.
+    3: Agrees on a meeting but without a specific date and time.
+    4: Agrees on a specific date and time (and who attends) or a concrete mutual action with a date.

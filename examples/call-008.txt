@@ -1,0 +1,45 @@
+REP: Hi, this is Sarah from LedgerLoop. I’m reaching out because I noticed you’re the Finance Manager at Sandstone Construction, and I work with companies in your space who handle large volumes of supplier invoices. Do you have a minute to talk?
+
+PROSPECT: Sure, I can spare a minute.
+
+REP: Thanks, I appreciate it. Can you tell me how your team currently processes supplier invoices?
+
+PROSPECT: Right now, we get invoices by email, and our AP clerk enters them into our accounting system. Then I or my assistant match them to purchase orders, and sometimes route them for approval.
+
+REP: Got it. How long does it usually take from receiving an invoice to having it approved and ready for payment?
+
+PROSPECT: It can take a few days, sometimes longer if someone’s out.
+
+REP: What would you say is the biggest challenge with your current process? Is it the time it takes, errors, or something else?
+
+PROSPECT: It’s mostly the time and chasing people for approvals. We occasionally miss early payment discounts because of that.
+
+REP: That’s definitely a common challenge. Just to make sure I understand, you’re overseeing the process, but do you make decisions about new software tools, or is that someone else?
+
+PROSPECT: I’m involved, but IT ultimately signs off. I help evaluate and make recommendations.
+
+REP: And would you say your company fits the size of teams that process at least 500 invoices a month?
+
+PROSPECT: Easily, probably closer to 1,000.
+
+REP: If you found a tool that could help your team cut invoice processing time in half and consistently track approvals, would you be looking to implement something like that soon, or are you set for this year?
+
+PROSPECT: We’d consider it in the next quarter if it helps the team.
+
+REP: That’s great. One way LedgerLoop helps construction firms is by automatically reading supplier invoices, matching them to POs, and routing them for approvals. For example, BuildRight Construction reduced their invoice cycle time by 60% and stopped missing discounts after switching to us.
+
+PROSPECT: That sounds interesting, but I’m not the right person. IT needs to be involved from the start.
+
+REP: I understand—thanks for letting me know. Just so I can help, are you usually the one who brings new finance tools to IT, or should I reach out to someone specific on your IT team?
+
+PROSPECT: I typically evaluate first, then loop in our IT Manager, Monica Lee.
+
+REP: Perfect. Would it make sense for us to set up a call next week with you and Monica to walk through the platform and answer any technical questions together?
+
+PROSPECT: That could work. How about next Wednesday at 2pm?
+
+REP: Wednesday at 2pm works for me. I’ll send a calendar invite for both you and Monica. Does that sound good?
+
+PROSPECT: Yes, looking forward to it.
+
+REP: Thanks, I’ll follow up with the details. Have a great day!

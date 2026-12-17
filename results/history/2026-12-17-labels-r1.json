@@ -1,0 +1,345 @@
+{
+  "date": "2026-12-17",
+  "calls": 40,
+  "configs": [
+    {
+      "config": "v1 / gpt-4.1-mini",
+      "rubric": "v1",
+      "model": "gpt-4.1-mini",
+      "overall": {
+        "n": 240,
+        "exact": 0.508,
+        "within_1": 0.908,
+        "qwk": 0.704,
+        "mae": 0.583,
+        "bias": 0.533
+      },
+      "per_criterion": {
+        "opening": {
+          "n": 40,
+          "exact": 0.35,
+          "within_1": 0.95,
+          "qwk": 0.712,
+          "mae": 0.7,
+          "bias": 0.7
+        },
+        "discovery": {
+          "n": 40,
+          "exact": 0.5,
+          "within_1": 0.8,
+          "qwk": 0.642,
+          "mae": 0.7,
+          "bias": 0.7
+        },
+        "qualification": {
+          "n": 40,
+          "exact": 0.55,
+          "within_1": 0.9,
+          "qwk": 0.752,
+          "mae": 0.55,
+          "bias": 0.5
+        },
+        "value": {
+          "n": 40,
+          "exact": 0.575,
+          "within_1": 0.9,
+          "qwk": 0.559,
+          "mae": 0.525,
+          "bias": 0.525
+        },
+        "objection_handling": {
+          "n": 40,
+          "exact": 0.6,
+          "within_1": 0.95,
+          "qwk": 0.733,
+          "mae": 0.45,
+          "bias": 0.35
+        },
+        "next_step": {
+          "n": 40,
+          "exact": 0.475,
+          "within_1": 0.95,
+          "qwk": 0.758,
+          "mae": 0.575,
+          "bias": 0.425
+        }
+      },
+      "total_score_spearman": 0.934,
+      "evidence_verified": null,
+      "invalid_scores": 0,
+      "cost_per_call_usd": 0.000314,
+      "latency_p50_s": 1.75,
+      "latency_p95_s": 2.08
+    },
+    {
+      "config": "v1 / gpt-4.1",
+      "rubric": "v1",
+      "model": "gpt-4.1",
+      "overall": {
+        "n": 240,
+        "exact": 0.696,
+        "within_1": 0.954,
+        "qwk": 0.829,
+        "mae": 0.35,
+        "bias": 0.308
+      },
+      "per_criterion": {
+        "opening": {
+          "n": 40,
+          "exact": 0.925,
+          "within_1": 1.0,
+          "qwk": 0.971,
+          "mae": 0.075,
+          "bias": 0.075
+        },
+        "discovery": {
+          "n": 40,
+          "exact": 0.65,
+          "within_1": 0.9,
+          "qwk": 0.761,
+          "mae": 0.45,
+          "bias": 0.45
+        },
+        "qualification": {
+          "n": 40,
+          "exact": 0.575,
+          "within_1": 0.9,
+          "qwk": 0.76,
+          "mae": 0.525,
+          "bias": 0.525
+        },
+        "value": {
+          "n": 40,
+          "exact": 0.675,
+          "within_1": 0.95,
+          "qwk": 0.697,
+          "mae": 0.375,
+          "bias": 0.375
+        },
+        "objection_handling": {
+          "n": 40,
+          "exact": 0.675,
+          "within_1": 0.975,
+          "qwk": 0.839,
+          "mae": 0.35,
+          "bias": 0.2
+        },
+        "next_step": {
+          "n": 40,
+          "exact": 0.675,
+          "within_1": 1.0,
+          "qwk": 0.883,
+          "mae": 0.325,
+          "bias": 0.225
+        }
+      },
+      "total_score_spearman": 0.97,
+      "evidence_verified": null,
+      "invalid_scores": 0,
+      "cost_per_call_usd": 0.001573,
+      "latency_p50_s": 1.13,
+      "latency_p95_s": 1.6
+    },
+    {
+      "config": "v2 / gpt-4.1-mini",
+      "rubric": "v2",
+      "model": "gpt-4.1-mini",
+      "overall": {
+        "n": 240,
+        "exact": 0.679,
+        "within_1": 0.954,
+        "qwk": 0.817,
+        "mae": 0.375,
+        "bias": 0.208
+      },
+      "per_criterion": {
+        "opening": {
+          "n": 40,
+          "exact": 0.775,
+          "within_1": 1.0,
+          "qwk": 0.928,
+          "mae": 0.225,
+          "bias": 0.225
+        },
+        "discovery": {
+          "n": 40,
+          "exact": 0.55,
+          "within_1": 0.875,
+          "qwk": 0.678,
+          "mae": 0.6,
+          "bias": 0.6
+        },
+        "qualification": {
+          "n": 40,
+          "exact": 0.675,
+          "within_1": 0.975,
+          "qwk": 0.795,
+          "mae": 0.375,
+          "bias": 0.125
+        },
+        "value": {
+          "n": 40,
+          "exact": 0.7,
+          "within_1": 0.95,
+          "qwk": 0.773,
+          "mae": 0.35,
+          "bias": 0.3
+        },
+        "objection_handling": {
+          "n": 40,
+          "exact": 0.65,
+          "within_1": 0.975,
+          "qwk": 0.821,
+          "mae": 0.375,
+          "bias": 0.325
+        },
+        "next_step": {
+          "n": 40,
+          "exact": 0.725,
+          "within_1": 0.95,
+          "qwk": 0.865,
+          "mae": 0.325,
+          "bias": -0.325
+        }
+      },
+      "total_score_spearman": 0.953,
+      "evidence_verified": 0.983,
+      "invalid_scores": 0,
+      "cost_per_call_usd": 0.000914,
+      "latency_p50_s": 5.76,
+      "latency_p95_s": 14.71
+    },
+    {
+      "config": "v2 / gpt-4.1",
+      "rubric": "v2",
+      "model": "gpt-4.1",
+      "overall": {
+        "n": 240,
+        "exact": 0.746,
+        "within_1": 0.967,
+        "qwk": 0.854,
+        "mae": 0.292,
+        "bias": 0.008
+      },
+      "per_criterion": {
+        "opening": {
+          "n": 40,
+          "exact": 1.0,
+          "within_1": 1.0,
+          "qwk": 1.0,
+          "mae": 0,
+          "bias": 0
+        },
+        "discovery": {
+          "n": 40,
+          "exact": 0.85,
+          "within_1": 0.95,
+          "qwk": 0.828,
+          "mae": 0.225,
+          "bias": 0.175
+        },
+        "qualification": {
+          "n": 40,
+          "exact": 0.475,
+          "within_1": 0.975,
+          "qwk": 0.756,
+          "mae": 0.55,
+          "bias": 0.1
+        },
+        "value": {
+          "n": 40,
+          "exact": 0.825,
+          "within_1": 1.0,
+          "qwk": 0.905,
+          "mae": 0.175,
+          "bias": 0.125
+        },
+        "objection_handling": {
+          "n": 40,
+          "exact": 0.75,
+          "within_1": 1.0,
+          "qwk": 0.883,
+          "mae": 0.25,
+          "bias": 0.2
+        },
+        "next_step": {
+          "n": 40,
+          "exact": 0.575,
+          "within_1": 0.875,
+          "qwk": 0.767,
+          "mae": 0.55,
+          "bias": -0.55
+        }
+      },
+      "total_score_spearman": 0.953,
+      "evidence_verified": 0.975,
+      "invalid_scores": 0,
+      "cost_per_call_usd": 0.004332,
+      "latency_p50_s": 1.87,
+      "latency_p95_s": 2.5
+    }
+  ],
+  "retest": {
+    "config": "v2 / gpt-4.1-mini",
+    "exact": 0.938,
+    "n": 240
+  },
+  "misses_by_2_or_more": [
+    {
+      "id": "call-006",
+      "criterion": "discovery",
+      "reference": 1,
+      "judge": 4,
+      "evidence": "Can you share a bit more about what happened or what didn\u2019t work for you with that previous tool?"
+    },
+    {
+      "id": "call-006",
+      "criterion": "next_step",
+      "reference": 3,
+      "judge": 1,
+      "evidence": "I\u2019ll send over some information and we can find a time that works for you to dig deeper into your requirements and see how we might help."
+    },
+    {
+      "id": "call-012",
+      "criterion": "next_step",
+      "reference": 3,
+      "judge": 1,
+      "evidence": "Great, I\u2019ll follow up so we can continue the conversation when the timing is right."
+    },
+    {
+      "id": "call-022",
+      "criterion": "qualification",
+      "reference": 1,
+      "judge": 3,
+      "evidence": "If you like, we can invite your AP manager as well."
+    },
+    {
+      "id": "call-023",
+      "criterion": "next_step",
+      "reference": 3,
+      "judge": 1,
+      "evidence": "I\u2019ll reach out again later in the year so we can explore if LedgerLoop is a good fit for your team."
+    },
+    {
+      "id": "call-027",
+      "criterion": "next_step",
+      "reference": 3,
+      "judge": 1,
+      "evidence": "Let me know once you\u2019ve reviewed it, and we can arrange a time to talk in more detail if you\u2019re interested."
+    },
+    {
+      "id": "call-028",
+      "criterion": "next_step",
+      "reference": 3,
+      "judge": 1,
+      "evidence": "Great, I\u2019ll follow up with some details and we can go from there."
+    },
+    {
+      "id": "call-031",
+      "criterion": "discovery",
+      "reference": 2,
+      "judge": 4,
+      "evidence": "Has your team had issues matching invoices to purchase orders or chasing approvals lately?"
+    }
+  ]
+}
